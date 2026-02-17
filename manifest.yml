@@ -25,6 +25,14 @@ dependencies:
   source: http://nginx.org/download/nginx-1.26.3.tar.gz
   source_sha256: 69ee2b237744036e61d24b836668aad3040dda461fe6f570f1787eab570c75aa
 - name: nginx
+  version: 1.26.3
+  uri: https://github.com/ivanovac/nginx-buildpack/releases/download/v1.3.0-beta/nginx_1.26.3_linux_x64_cflinuxfs5.tgz
+  sha256: 18a9ae2ca92246a91ac45be6c31e70f3d664f80bfafc62d53f5499e71ecaea77
+  cf_stacks:
+  - cflinuxfs5
+  source: http://nginx.org/download/nginx-1.26.3.tar.gz
+  source_sha256: 69ee2b237744036e61d24b836668aad3040dda461fe6f570f1787eab570c75aa
+- name: nginx
   version: 1.27.5
   uri: https://buildpacks.cloudfoundry.org/dependencies/nginx/nginx_1.27.5_linux_x64_cflinuxfs3_2c196318.tgz
   sha256: 2c196318c616f432b05bff4b288091f81cdc0e90c002042b2e726124b7c30592
@@ -41,6 +49,14 @@ dependencies:
   source: http://nginx.org/download/nginx-1.27.5.tar.gz
   source_sha256: e96acebb9c2a6db8a000c3dd1b32ecba1b810f0cd586232d4d921e376674dd0e
 - name: nginx
+  version: 1.27.5
+  uri: https://github.com/ivanovac/nginx-buildpack/releases/download/v1.3.0-beta/nginx_1.27.5_linux_x64_cflinuxfs5.tgz
+  sha256: f368e88ffe6f2202d363ecc887e5736bb167798f254e0758dbc670aea5b376db
+  cf_stacks:
+  - cflinuxfs5
+  source: http://nginx.org/download/nginx-1.27.5.tar.gz
+  source_sha256: e96acebb9c2a6db8a000c3dd1b32ecba1b810f0cd586232d4d921e376674dd0e
+- name: nginx
   version: 1.28.1
   uri: https://buildpacks.cloudfoundry.org/dependencies/nginx/nginx_1.28.1_linux_x64_cflinuxfs4_2c1e026e.tgz
   sha256: 2c1e026eb52f83da4c6aa9447967af83bb227737a09e0ae2068bf1029d92bc87
@@ -49,11 +65,27 @@ dependencies:
   source: http://nginx.org/download/nginx-1.28.1.tar.gz
   source_sha256: 40e7a0916d121e8905ef50f2a738b675599e42b2224a582dd938603fed15788e
 - name: nginx
+  version: 1.28.1
+  uri: https://github.com/ivanovac/nginx-buildpack/releases/download/v1.3.0-beta/nginx_1.28.1_linux_x64_cflinuxfs5.tgz
+  sha256: 81fa35282a49b003270174486573a95c799b3d10713602197d2732f57e40c863
+  cf_stacks:
+  - cflinuxfs5
+  source: http://nginx.org/download/nginx-1.28.1.tar.gz
+  source_sha256: 40e7a0916d121e8905ef50f2a738b675599e42b2224a582dd938603fed15788e
+- name: nginx
   version: 1.29.4
   uri: https://buildpacks.cloudfoundry.org/dependencies/nginx/nginx_1.29.4_linux_x64_cflinuxfs4_1cec02c3.tgz
   sha256: 1cec02c3ecad1da31cde0cdf51aec98c94fe5202689099d890bd479c4be950a0
   cf_stacks:
   - cflinuxfs4
+  source: http://nginx.org/download/nginx-1.29.4.tar.gz
+  source_sha256: 5a7d37eee505866fbab5810fa9f78247d6d5d9157a595c4e7a72043141ddab25
+- name: nginx
+  version: 1.29.4
+  uri: https://github.com/ivanovac/nginx-buildpack/releases/download/v1.3.0-beta/nginx_1.29.4_linux_x64_cflinuxfs5.tgz
+  sha256: c63d9f769b29a1f910b7bab9e93ef76bfeb0105613309b0104f467f450d993d5
+  cf_stacks:
+  - cflinuxfs5
   source: http://nginx.org/download/nginx-1.29.4.tar.gz
   source_sha256: 5a7d37eee505866fbab5810fa9f78247d6d5d9157a595c4e7a72043141ddab25
 - name: openresty
@@ -73,6 +105,14 @@ dependencies:
   source: http://openresty.org/download/openresty-1.21.4.4.tar.gz
   source_sha256: 65891c3d3bf0132d931e5f907d7d997455e8dbf50413d3ee662cde41dd55909c
 - name: openresty
+  version: 1.21.4.4
+  uri: https://github.com/ivanovac/nginx-buildpack/releases/download/v1.3.0-beta/openresty_1.21.4.4_linux_x64_cflinuxfs5.tgz
+  sha256: 55038ef544e77112a18e099f730199705ec3a2845e0707cc3d99e58ef2ac2c1b
+  cf_stacks:
+  - cflinuxfs5
+  source: http://openresty.org/download/openresty-1.21.4.4.tar.gz
+  source_sha256: 65891c3d3bf0132d931e5f907d7d997455e8dbf50413d3ee662cde41dd55909c
+- name: openresty
   version: 1.25.3.2
   uri: https://buildpacks.cloudfoundry.org/dependencies/openresty/openresty_1.25.3.2_linux_x64_cflinuxfs3_2ab7e6b7.tgz
   sha256: 2ab7e6b757fb3cc5f60e0f85a775e75e7ad8b27e59bf8ab0d6bc80400f1754b9
@@ -89,16 +129,43 @@ dependencies:
   source: http://openresty.org/download/openresty-1.25.3.2.tar.gz
   source_sha256: 2d564022b06e33b45f7e5cfaf1e5dc571d38d61803af9fa2754dfff353c28d9c
 - name: openresty
+  version: 1.25.3.2
+  uri: https://github.com/ivanovac/nginx-buildpack/releases/download/v1.3.0-beta/openresty_1.25.3.2_linux_x64_cflinuxfs5.tgz
+  sha256: 213d9ca8a1521a82ecf3f758aa7c6085bb90f7889bff39eb7c3edaf6419a63a6
+  cf_stacks:
+  - cflinuxfs5
+  source: http://openresty.org/download/openresty-1.25.3.2.tar.gz
+  source_sha256: 2d564022b06e33b45f7e5cfaf1e5dc571d38d61803af9fa2754dfff353c28d9c
+- name: openresty
   version: 1.27.1.2
   uri: https://buildpacks.cloudfoundry.org/dependencies/openresty/openresty_1.27.1.2_linux_x64_cflinuxfs4_960ac130.tgz
   sha256: 960ac1308d8bfa9e6fad631a2d0e2969a5b6009755fcb4fc7dbc4a5517947678
+  cf_stacks:
+  - cflinuxfs4
+  source: http://openresty.org/download/openresty-1.27.1.2.tar.gz
+  source_sha256: 74f076f7e364b2a99a6c5f9bb531c27610c78985abe956b442b192a2295f7548
+- name: openresty
+  version: 1.27.1.2
+  uri: https://github.com/ivanovac/nginx-buildpack/releases/download/v1.3.0-beta/openresty_1.27.1.2_linux_x64_cflinuxfs5.tgz
+  sha256: 8423db361db41692affb17f63b1e81dd000f286977e93d5c9d34d05235b6f108
+  cf_stacks:
+  - cflinuxfs5
+  source: http://openresty.org/download/openresty-1.27.1.2.tar.gz
+  source_sha256: 74f076f7e364b2a99a6c5f9bb531c27610c78985abe956b442b192a2295f7548
+- name: openresty
   version: 1.29.2.1
   uri: https://buildpacks.cloudfoundry.org/dependencies/openresty/openresty_1.29.2.1_linux_x64_cflinuxfs4_7cd7b4d7.tgz
   sha256: 7cd7b4d7e981b3ed413939febe9b6e5fc187fb5884780c9bc2e705779dbe8b72
   cf_stacks:
   - cflinuxfs4
-  source: http://openresty.org/download/openresty-1.27.1.2.tar.gz
-  source_sha256: 74f076f7e364b2a99a6c5f9bb531c27610c78985abe956b442b192a2295f7548
+  source: http://openresty.org/download/openresty-1.29.2.1.tar.gz
+  source_sha256: 52b2d096743dbc812f654b295087ef28fc24b2d40c1ba30aeae51cac21caf2b9
+- name: openresty
+  version: 1.29.2.1
+  uri: https://github.com/ivanovac/nginx-buildpack/releases/download/v1.3.0-beta/openresty_1.29.2.1_linux_x64_cflinuxfs5.tgz
+  sha256: 68d4b54d1250ca87322bdaa02838e3d1910831fd4b7392b49c326d7378a76cc8
+  cf_stacks:
+  - cflinuxfs5
   source: http://openresty.org/download/openresty-1.29.2.1.tar.gz
   source_sha256: 52b2d096743dbc812f654b295087ef28fc24b2d40c1ba30aeae51cac21caf2b9
 pre_package: scripts/build.sh
